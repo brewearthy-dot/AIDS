@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Impact Hub — Cyberpunk 3D Neon Mind Map Presentation</title>
+  <meta name="description" content="Interactive cyberpunk 3D neon mind map educating Students and Business Owners on how AI transforms industries and business processes." />
+
+  <!-- Local Offline Tailwind CSS -->
+  <script src="./vendor/tailwindcss.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Space Grotesk', 'Segoe UI', 'system-ui', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'Segoe UI', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'Cascadia Code', 'Consolas', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="bg-[#0D0620] text-slate-50 antialiased selection:bg-fuchsia-500/40 selection:text-white">
+  <div id="root"></div>
+
+  <!-- Classic Relative Scripts (Works 100% Offline via both http:// and file:// double-click) -->
+  <script defer src="./vendor/react.production.min.js"></script>
+  <script defer src="./vendor/react-dom.production.min.js"></script>
+  <script defer src="./vendor/framer-motion.js"></script>
+  <script defer src="./vendor/htm.umd.js"></script>
+  <script defer src="./dist/app.bundle.js"></script>
+</body>
+</html>
